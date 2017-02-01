@@ -1,8 +1,6 @@
 ## [[Overview|Home]]
 
-## HomeControl-server
-
-### Overview
+## [[HomeControl-server|HomeControl Server]]
 
 ### Bundles
 
@@ -20,9 +18,9 @@ Accounts
 
 ## HomeControl-webserver
 
-### Overview
+-
 
 
 ## HomeControl-mirrorUI
 
-### Overview
+-
