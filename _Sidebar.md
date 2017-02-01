@@ -4,23 +4,18 @@
 
 ### Bundles
 
-Information Services
-* Weather forecast
-* TV Listings
-
-Devices
-* LG TV (Netcast OS)
-* Virgin Media (TiVo)
-
-Accounts
-* Nest
+* [Info Service] Weather forecast
+* [Info Service] TV Listings
+* [Device] LG TV (Netcast OS)
+* [Device] Virgin Media (TiVo)
+* [Account] Nest
 
 
 ## HomeControl-webserver
 
--
+.
 
 
 ## HomeControl-mirrorUI
 
--
+.
