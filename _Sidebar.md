@@ -1,14 +1,22 @@
 ## [[Overview|Home]]
 
-## Bundles
+## HomeControl-server
 
-### Information Services
+### Overview
+
+### Bundles
+
+Information Services
 * Weather forecast
 * TV Listings
 
-### Devices
+Devices
 * LG TV (Netcast OS)
 * Virgin Media (TiVo)
 
-### Accounts
+Accounts
 * Nest
+
+## HomeControl-webserver
+
+## HomeControl-mirrorUI
