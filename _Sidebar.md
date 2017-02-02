@@ -2,9 +2,9 @@
 
 ## [[HomeControl-server|HomeControl Server]]
 
-### [[API Guide|Homecontrol Server: API Guide]]
+#### [[API Guide|Homecontrol Server: API Guide]]
 
-### Bundles
+#### Bundles
 
 * [Info Service] Weather forecast
 * [Info Service] TV Listings
