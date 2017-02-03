@@ -6,5 +6,5 @@ Inspiration taken from [[Magic Mirror|https://magicmirror.builders/]].
 
 # Interfaces
 
-![server-interfaces](https://github.com/robe16/HomeControl-documentation/blob/master/img_interfaces_mirrorui-server.jpg)
+![server-interfaces](https://github.com/robe16/HomeControl-documentation/blob/master/images/interfaces/img_interfaces_mirrorui-server.jpg)
 **Figure: HomeControl-mirrorUI interfaces to HomeControl-server**
