@@ -4,6 +4,8 @@
 
 #### [[API Guide|Homecontrol Server: API Guide]]
 
+#### [[Configuration|Homecontrol Server: Configuration]]
+
 #### Bundles
 
 * [[[Info Service] Weather forecast|Homecontrol Server: Bundles: [Info Service] Weather forecast]]
