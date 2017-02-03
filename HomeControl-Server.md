@@ -4,7 +4,7 @@ Being the core of the HomeControl project, the HomeControl-server acts as a serv
 
 # Interfaces
 
-![server-interfaces](https://github.com/robe16/HomeControl-documentation/blob/master/img_interfaces_server-devices.jpg)
+![server-interfaces](https://github.com/robe16/HomeControl-documentation/blob/master/images/interfaces/img_interfaces_server-devices.jpg)
 **Figure: HomeControl-server interfaces**
 
 # Prerequisite python packages
