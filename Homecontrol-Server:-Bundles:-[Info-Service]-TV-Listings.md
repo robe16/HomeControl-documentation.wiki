@@ -8,7 +8,7 @@ TV Listings are used in a set data structure within the HomeControl-server and i
 
 Example data structure for TV listings is shown below:
 
-_**TODO:** Example weather forecast data structure_
+_**TODO:** Example tv listings data structure_
 
 
 # Data Sources
