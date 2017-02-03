@@ -4,7 +4,7 @@ The HTML user interface of the HomeControl project. The HomeControl-webserver is
 
 # Interfaces
 
-![server-interfaces](https://github.com/robe16/HomeControl-documentation/blob/master/img_interfaces_webserver-server.jpg)
+![server-interfaces](https://github.com/robe16/HomeControl-documentation/blob/master/images/interfaces/img_interfaces_webserver-server.jpg)
 **Figure: HomeControl-webserver interfaces (including links to HomeControl-server)**
 
 # Prerequisite python packages
