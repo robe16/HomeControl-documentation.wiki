@@ -2,7 +2,7 @@
 
 The HTML user interface of the HomeControl project. The HomeControl-webserver is defaulted to run locally to the HomeControl-server (same Raspberry Pi) and presents APIs over the local network. HTML pages are created on demand using information from HomeControl-server and commands to devices, etc. are relayed to HomeControl-server for action.
 
-<img src="https://github.com/robe16/HomeControl-documentation/blob/master/images/screenshots/webserver/img_screenshot_webserver_desktop_generic_home.png" border="10"/>
+<kbd>![Home Screen](https://github.com/robe16/HomeControl-documentation/blob/master/images/screenshots/webserver/img_screenshot_webserver_desktop_generic_home.png)</kbd>
 **Figure: HomeControl-webserver user interface - Home screen**
 
 # Interfaces
