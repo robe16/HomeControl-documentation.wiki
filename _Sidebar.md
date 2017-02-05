@@ -4,7 +4,10 @@
 
 #### [[API Guide|Homecontrol Server: API Guide]]
 
-#### [[Configuration|Homecontrol Server: Configuration]]
+#### Configuration
+
+* [[Bundles|HomeControl Server: Configuration: Bundles]]
+* [[Users|HomeControl Server: Configuration: Users]]
 
 #### Bundles
 
