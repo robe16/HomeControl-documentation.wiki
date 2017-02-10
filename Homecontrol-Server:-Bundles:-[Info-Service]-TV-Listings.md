@@ -6,9 +6,46 @@
 
 TV Listings are used in a set data structure within the HomeControl-server and is shared to the requesting clients in the same structure. The python module(s) for retrieving listing data from online sources convert the incoming data to suit the required specification.
 
+Outline structure as follows:
+
+    {
+        "<category_id>": {
+            "<channel_id>": {
+                "<listing_start_time>": {
+                    "start": "YYYY-MM-DD HH:MM:SS",
+                    "desc": "string",
+                    "end": "YYYY-MM-DD HH:MM:SS",
+                    "subtitle": "string",
+                    "title": "string"
+                }
+            }
+        }
+    }
+
 Example data structure for TV listings is shown below:
 
-_**TODO:** Example tv listings data structure_
+    {
+        "0": {
+            "0": {
+                "2017-02-10 09:50:00": {
+                    "start": "2017-02-10 09:50:00",
+                    "desc": "A team of the world's greatest superheroes unite to try to save mankind. Awesome action starring Robert Downey Jr, Scarlett Johansson, Chris Evans and Tom Hiddleston. (2012)(138mins) Also in HD",
+                    "end": "2017-02-10 12:15:00",
+                    "subtitle": "",
+                    "title": "Avengers Assemble"
+                },
+                "2017-02-10 12:15:00": {...},
+                ...
+            },
+            "1": {...},
+            "2": {...}
+        "1" {
+            "0": {...},
+            "1": {...},
+            ...
+        },
+        ...
+    }
 
 
 # Data Sources
