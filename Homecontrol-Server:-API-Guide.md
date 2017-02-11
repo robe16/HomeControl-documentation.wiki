@@ -1,3 +1,18 @@
+## Server configuration requests
+
+**GET** `/cache/setup`
+
+Request data to get server and device configuration in json format.
+
+**GET** `/cache/users`
+
+Request data to get user configuration in json format.
+
+**GET** `/cache/tvchannels`
+
+Request data to get TV channel configuration in json format.
+
+
 ## Data requests
 
 **GET** `data/device/{room_id}/{device_id}/{resource_requested}`
