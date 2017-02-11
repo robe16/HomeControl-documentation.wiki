@@ -22,6 +22,8 @@ Outline structure as follows:
         }
     }
 
+The <category_id> and <channel_id> values are as per the [[TV channels configuration|HomeControl Server: Configuration: TV Channels]] and can be retrieved by clients using the **GET** `/cache/tvchannels` API.
+
 Example data structure for TV listings is shown below:
 
     {
