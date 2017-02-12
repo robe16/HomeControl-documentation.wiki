@@ -59,14 +59,14 @@ Example data structure for weather forecast is shown below:
                         "temp_feels": "-2",
                         "time": "00:00",
                         "precipitation_prob": "8"
-                },
-                "1": {...},
-                "2": {...},
-                "3": {...},
-                "4": {...},
-                "5": {...},
-                "6": {...},
-                "7": {...}
+                    },
+                    "1": {...},
+                    "2": {...},
+                    "3": {...},
+                    "4": {...},
+                    "5": {...},
+                    "6": {...},
+                    "7": {...}
                 },
                 "nighttime": {
                     "wind_speed": "9",
@@ -91,6 +91,10 @@ Example data structure for weather forecast is shown below:
                     "humidity": "77",
                     "temp_feels": "0",
                     "precipitation_prob": "47"
+                },
+                "sunRiseSet": {
+                    "sunrise": "2017-02-10 07:30:32",
+                    "sunset": "2017-02-10 17:12:05"
                 }
             },
             "1": {...},
@@ -106,3 +110,4 @@ Example data structure for weather forecast is shown below:
 The following data sources are used to retrieve the necessary information:
 
 * Met Office: http://www.metoffice.gov.uk/datapoint
+* Sunset-Sunrise: http://sunrise-sunset.org/api
