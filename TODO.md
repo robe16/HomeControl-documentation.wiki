@@ -1,10 +1,18 @@
 #### [ ] Sunrise and Sunset
-- [x] [SERVER] Add sunrise and sunset times to weather info bundle
-- [x] [WEB SERVER] Use sunrise and sunset times from server in HTML rendered GUI
-- [ ] [MIRROR UI] Use sunrise and sunset times from server in HTML rendered GUI
+- [x] [SERVER] Add sunrise and sunset times to weather info bundle.
+- [x] [WEB SERVER] Use sunrise and sunset times from server in HTML rendered GUI.
+- [ ] [MIRROR UI] Use sunrise and sunset times from server in HTML rendered GUI.
 
 #### [ ] TV Listings
-- [ ] [SERVER] TV Listings: Allow for repeat of existing listing source items through +1 lookups.
+- [ ] [SERVER] Allow for repeat of existing listing source items through +1 lookups.
+
+#### [ ] Device: TiVo
+- [ ] [WEB SERVER] TiVo GUI to include now-next and/or tv listing UI for changing channel.
+- [ ] [SERVER] Add new command for 'Input PIN' that will submit the PIN as a series of four numerical commands to the device.
+
+#### [ ] Device LG TV
+- [ ] [SERVER] Setup/config to include input (HDMI, VGA, etc.) and input device name
+- [ ] [WEB SERVER] Use device config for inputs (HDMI, VGA, etc.) and have 'shortcut' buttons to change input.
 
 #### [ ] Web UI general design
-- [ ] [WEB SERVER] UI: Include inactivity timer to redirect to home page
+- [ ] [WEB SERVER] Include inactivity timer to redirect to home page.
