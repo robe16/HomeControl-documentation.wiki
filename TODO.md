@@ -3,6 +3,11 @@
 - [x] [WEB SERVER] Use sunrise and sunset times from server in HTML rendered GUI.
 - [ ] [MIRROR UI] Use sunrise and sunset times from server in HTML rendered GUI.
 
+#### [ ] News
+- [x] [SERVER] Info-service to retrieve news articles from online sources.
+- [x] [WEB SERVER] Use news articles from server in HTML rendered GUI.
+- [ ] [MIRROR UI] Use news articles from server in HTML rendered GUI.
+
 #### [ ] TV Listings
 - [ ] [SERVER] Allow for repeat of existing listing source items through +1 lookups.
 
