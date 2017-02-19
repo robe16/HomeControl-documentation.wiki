@@ -15,13 +15,9 @@ Request data to get TV channel configuration in json format.
 
 ## Data requests
 
-**GET** `data/device/{room_id}/{device_id}/{resource_requested}`
+**GET** `data/device/{group_id}/{device_id}/{resource_requested}`
 
-Request data for/from a particular device as requested by the {room_id} and {device_id} variables. {resource_requested} indicates the resource requested from the device.
-
-**GET** `/data/account/{account_id}/{resource_requested}`
-
-Request data for/from a particular account as requested by the {account_id} variable. {resource_requested} indicates the resource requested from the device.
+Request data for/from a particular device as requested by the {group_id} and {device_id} variables. {resource_requested} indicates the resource requested from the device.
 
 **GET** `/data/info/{service}/{resource_requested}`
 
@@ -30,13 +26,9 @@ Request data for/from a particular information service as requested by the {serv
 
 ## Handle commands
 
-**POST** `/command/device/{room_id}/{device_id}`
+**POST** `/command/device/{group_id}/{device_id}`
 
-Submit commands to the server for relaying to the particular device as requested by the {room_id} and {device_id} variables.
-
-**POST** `/command/account/{account_id}`
-
-Submit commands to the server for relaying to the particular account as requested by the {account_id} variable.
+Submit commands to the server for relaying to the particular device as requested by the {group_id} and {device_id} variables.
 
 
 ## Image requests
