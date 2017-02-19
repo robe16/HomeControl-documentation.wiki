@@ -19,7 +19,7 @@
 * [[[Info Service] TV Listings|Homecontrol Server: Bundles: [Info Service] TV Listings]]
 * [[[Device] LG TV (Netcast OS)|Homecontrol Server: Bundles: [Device] LG TV (Netcast OS)]]
 * [[[Device] Virgin Media (TiVo)|Homecontrol Server: Bundles: [Device] Virgin Media (TiVo)]]
-* [[[Account] Nest|Homecontrol Server: Bundles: [Account] Nest]]
+* [[[Device] Nest|Homecontrol Server: Bundles: [Device] Nest]]
 
 
 ## [[HomeControl-webserver|HomeControl Webserver]]
@@ -33,7 +33,7 @@
 * [[[Info Service] TV Listings|Homecontrol Webserver: Bundles: [Info Service] TV Listings]]
 * [[[Device] LG TV (Netcast OS)|Homecontrol Webserver: Bundles: [Device] LG TV (Netcast OS)]]
 * [[[Device] Virgin Media (TiVo)|Homecontrol Webserver: Bundles: [Device] Virgin Media (TiVo)]]
-* [[[Account] Nest|Homecontrol Webserver: Bundles: [Account] Nest]]
+* [[[Device] Nest|Homecontrol Webserver: Bundles: [Device] Nest]]
 
 
 ## [[HomeControl-mirrorUI|HomeControl MirrorUI]]
