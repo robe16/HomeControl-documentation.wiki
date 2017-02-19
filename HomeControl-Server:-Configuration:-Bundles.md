@@ -28,6 +28,7 @@ Example bundles configuration json:
                         },
                         "details": {
                             "mak": "0123456789",
+                            "pin": "1234",
                             "ipaddress": "192.168.0.x"
                         }
                     }
