@@ -7,6 +7,11 @@ Being the core of the HomeControl project, the HomeControl-server acts as a serv
 ![server-interfaces](https://github.com/robe16/HomeControl-documentation/blob/master/images/interfaces/img_interfaces_server-devices.jpg)
 **Figure: HomeControl-server interfaces**
 
+# Internal Components/Class View
+
+![server-components-bundles](https://github.com/robe16/HomeControl-documentation/blob/master/images/inner-components/img_inner-components_server-devices.jpg)
+**Figure: HomeControl-server class interactions relating to bundles (devices and info services)**
+
 # Prerequisite python packages
 
 The following python packages require installation on the target system:
