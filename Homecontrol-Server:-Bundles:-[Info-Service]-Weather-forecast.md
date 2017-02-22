@@ -1,10 +1,15 @@
 # Overview
--- coming soon --
+
+Weather forecast information is retrieved from the Met Office using the "structure_town" value from the [[Bundles Configuration|HomeControl Server: Configuration: Bundles]] file.
+
+The weather bundle also uses the Met Office to retrieve the longitude and latitude of the location, which in turn is used to retrieve sunrise and sunset times from the Sunrise-Sunset service.
+
+Information is requested from the data sources ad hoc to ensure the most up to date forecast is returned to the client. A five day forecast with 3-hourly forecast is returned with each days sunrise and sunset times in json format (see below).
 
 
 # Data structure
 
-Weather forecast information is used in a set data structure within the HomeControl-server and is shared to the requesting clients in the same structure. The python module(s) for retrieving forecast data from online sources convert the incoming data to suit the required specification.
+Weather forecast information is used in a set data structure within the HomeControl-server and is shared to the requesting clients in this same format. The python module(s) for retrieving forecast data from online sources transform the requested data from each source to suit the required specification.
 
 Example data structure for weather forecast is shown below:
 
