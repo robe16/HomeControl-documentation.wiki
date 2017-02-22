@@ -21,3 +21,8 @@
 
 #### [ ] Web UI general design
 - [ ] [WEB SERVER] Include inactivity timer to redirect to home page.
+
+#### [ ] Publish and subscribe pattern for 'cache' items (bundle config, users, etc.)
+- [ ] [SERVER] Create a process that will push the'cache' information to systems that have subscribed for updates.
+- [ ] [WEB SERVER] Create API to receive published 'cache' items.
+- [ ] [WEB SERVER] Change request for 'cache' items to only run on startup and then pubsub thereafter.
