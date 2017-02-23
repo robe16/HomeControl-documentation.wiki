@@ -1,5 +1,7 @@
 # Overview
--- coming soon --
+TV Listings information is retrieved from the bleb.org. The listing data is gathered when the server starts, and at 6am each day.
+
+Information is requested from the data sources on a daily basis and held in memory until requested by the clients.
 
 
 # Data structure
@@ -22,7 +24,7 @@ Outline structure as follows:
         }
     }
 
-The <category_id> and <channel_id> values are as per the [[TV channels configuration|HomeControl Server: Configuration: TV Channels]] and can be retrieved by clients using the **GET** `/cache/tvchannels` API.
+The <category_id> and <channel_id> values are as per the [[TV channels list|HomeControl Server: Lists: TV Channels]] and can be retrieved by clients using the **GET** `/cache/tvchannels` API.
 
 Example data structure for TV listings is shown below:
 
