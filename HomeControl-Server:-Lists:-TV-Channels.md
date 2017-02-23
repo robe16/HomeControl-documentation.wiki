@@ -34,10 +34,10 @@ Example TV channels list json:
                 }
             },
             "1": {
-                "category": ...,
+                "category": "...",
                 "channels": {...}
             },
-            "2": {...},
+            "...": {...},
             ...
         }
     }
