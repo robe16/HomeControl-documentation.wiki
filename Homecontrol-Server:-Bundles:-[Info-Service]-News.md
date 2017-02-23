@@ -20,9 +20,9 @@ Example data structure for news is shown below:
                     "url": "http://www.bbc.co.uk/news",
                     "category": "general",
                     "logos": {
-                        "small": ""http://i.newsapi.org/bbc-news-s.png",
-                        "medium": ""http://i.newsapi.org/bbc-news-m.png",
-                        "large": ""http://i.newsapi.org/bbc-news-l.png"
+                        "small": "http://i.newsapi.org/bbc-news-s.png",
+                        "medium": "http://i.newsapi.org/bbc-news-m.png",
+                        "large": "http://i.newsapi.org/bbc-news-l.png"
                     }
                 },
                 "articles": [
