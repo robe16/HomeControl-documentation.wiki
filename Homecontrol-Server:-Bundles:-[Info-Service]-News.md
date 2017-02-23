@@ -11,29 +11,35 @@ News information is used in a set data structure within the HomeControl-server a
 
 Example data structure for news is shown below:
 
-    **COMING SOON**
-
- -
-
     {
         "news_articles": {
-            "_source_name_": {
+            "bbc-news": {
                 "source_details": {
-                    "name": "",
-                    "description": "",
-                    "url": "",
-                    "category": "",
+                    "name": "BBC News",
+                    "description": "Use BBC News for up-to-the-minute news, breaking news, video, audio and feature stories. BBC News provides trusted World and UK news as well as local and regional perspectives. Also entertainment, business, science, technology and health news.",
+                    "url": "http://www.bbc.co.uk/news",
+                    "category": "general",
                     "logos": {
-                        "small": "",
-                        "medium": "",
-                        "large": ""
+                        "small": ""http://i.newsapi.org/bbc-news-s.png",
+                        "medium": ""http://i.newsapi.org/bbc-news-m.png",
+                        "large": ""http://i.newsapi.org/bbc-news-l.png"
                     }
                 },
-                "articles": {}
+                "articles": [
+                    {
+                        "author":"BBC News",
+                        "title":"Storm Doris winds reach 94mph as it hits UK",
+                        "description":"Parts of the UK are facing travel disruption as Storm Doris brings high winds and some snow.",
+                        "url":"http://www.bbc.co.uk/news/uk-39060095",
+                        "urlToImage":"http://ichef-1.bbci.co.uk/news/1024/cpsprodpb/CB99/production/_94812125_mediaitem94812123.jpg",
+                        "publishedAt":"2017-02-23T11:48:47Z"
+                    },
+                    {...}
+                ]
             },
-            "_source_name_": {
+            "...": {
                 "source_details": {...}
-                "articles": {...}
+                "articles": [...]
             },
             ...
         }
