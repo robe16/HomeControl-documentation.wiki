@@ -6,11 +6,11 @@
 
 #### [[API Guide|Homecontrol Server: API Guide]]
 
-#### Configuration
+#### Server Configuration & Default Lists
 
-* [[Bundles|HomeControl Server: Configuration: Bundles]]
-* [[Users|HomeControl Server: Configuration: Users]]
-* [[TV Channels|HomeControl Server: Configuration: TV Channels]]
+* [[[Configuration] Bundles|HomeControl Server: Configuration: Bundles]]
+* [[[Configuration] Users|HomeControl Server: Configuration: Users]]
+* [[[List] TV Channels|HomeControl Server: Lists: TV Channels]]
 
 #### Bundles
 
