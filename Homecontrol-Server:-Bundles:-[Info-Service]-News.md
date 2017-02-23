@@ -13,6 +13,32 @@ Example data structure for news is shown below:
 
     **COMING SOON**
 
+ -
+
+    {
+        "news_articles": {
+            "_source_name_": {
+                "source_details": {
+                    "name": "",
+                    "description": "",
+                    "url": "",
+                    "category": "",
+                    "logos": {
+                        "small": "",
+                        "medium": "",
+                        "large": ""
+                    }
+                },
+                "articles": {}
+            },
+            "_source_name_": {
+                "source_details": {...}
+                "articles": {...}
+            },
+            ...
+        }
+    }
+
 # Data Sources
 
 The following data sources are used to retrieve the necessary information:
