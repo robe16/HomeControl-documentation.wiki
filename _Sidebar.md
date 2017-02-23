@@ -10,6 +10,7 @@
 
 * [[[Configuration] Bundles|HomeControl Server: Configuration: Bundles]]
 * [[[Configuration] Users|HomeControl Server: Configuration: Users]]
+* [[[List] Bundles|HomeControl Server: Lists: Bundles]]
 * [[[List] TV Channels|HomeControl Server: Lists: TV Channels]]
 
 #### Bundles
