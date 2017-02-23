@@ -1,6 +1,9 @@
 # Overview
--- coming soon --
 
+-- coming soon --
+News information is retrieved from the News API. The articles from selected news publishers are retrieved using "news_sources" value from the [[Users Configuration|HomeControl Server: Configuration: Users]] file.
+
+Information is requested from the data sources ad hoc to ensure the most up to date news articles are returned to the client. At present, a user is required in the request and no fallback/default "news_sources" lists is used.
 
 # Data structure
 
