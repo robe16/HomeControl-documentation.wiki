@@ -1,5 +1,5 @@
-* [TV Apps List](https://github.com/robe16/HomeControl-documentation/wiki/Homecontrol-Server:-Bundles:-%5BDevice%5D-LG-TV-(Netcast-OS)#tv-apps-list)
-* [LG developer documentation for Netcast TVs](https://github.com/robe16/HomeControl-documentation/wiki/Homecontrol-Server:-Bundles:-%5BDevice%5D-LG-TV-(Netcast-OS)#lg-developer-documentation-for-netcast-tvs)
+* [TV Apps List](#tv-apps-list)
+* [LG developer documentation for Netcast TVs](#lg-developer-documentation-for-netcast-tvs)
 
 # Overview
 
