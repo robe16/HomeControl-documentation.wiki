@@ -1,5 +1,5 @@
-* [[TV Apps List|Homecontrol Server: Bundles: [Device] LG TV (Netcast OS)# TV Apps List]]
-* [[LG developer documentation for Netcast TVs|Homecontrol Server: Bundles: [Device] LG TV (Netcast OS)# LG developer documentation for Netcast TVs]]
+* [TV Apps List](# TV Apps List)
+* [LG developer documentation for Netcast TVs](#LG developer documentation for Netcast TVs)
 
 # Overview
 
