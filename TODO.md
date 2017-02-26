@@ -1,8 +1,3 @@
-#### [ ] Sunrise and Sunset
-- [x] [SERVER] Add sunrise and sunset times to weather info bundle.
-- [x] [WEB SERVER] Use sunrise and sunset times from server in HTML rendered GUI.
-- [ ] [MIRROR UI] Use sunrise and sunset times from server in HTML rendered GUI.
-
 #### [ ] News
 - [x] [SERVER] Info-service to retrieve news articles from online sources.
 - [x] [WEB SERVER] Use news articles from server in HTML rendered GUI.
@@ -23,6 +18,11 @@
 - [ ] [WEB SERVER] Include inactivity timer to redirect to home page.
 
 #### [ ] Publish and subscribe pattern for 'cache' items (bundle config, users, etc.)
-- [ ] [SERVER] Create a process that will push the'cache' information to systems that have subscribed for updates.
+- [ ] [SERVER] Create a process that will push the 'cache' information to systems that have subscribed for updates.
 - [ ] [WEB SERVER] Create API to receive published 'cache' items.
-- [ ] [WEB SERVER] Change request for 'cache' items to only run on startup and then pubsub thereafter.
+- [ ] [WEB SERVER] Change request for 'cache' items to only run on startup and then pub/sub thereafter.
+
+#### [x] Sunrise and Sunset
+- [x] [SERVER] Add sunrise and sunset times to weather info bundle.
+- [x] [WEB SERVER] Use sunrise and sunset times from server in HTML rendered GUI.
+- [x] [MIRROR UI] Use sunrise and sunset times from server in HTML rendered GUI.
