@@ -13,9 +13,10 @@
 - [ ] [WEB SERVER] Include inactivity timer to redirect to home page.
 
 #### Publish and subscribe pattern for 'cache' items (bundle config, users, etc.)
+- [x] [SERVER] Create API to receive subscriptions for 'cache' information when updated.
 - [ ] [SERVER] Create a process that will push the 'cache' information to systems that have subscribed for updates.
-- [ ] [WEB SERVER] Create API to receive published 'cache' items.
-- [ ] [WEB SERVER] Change request for 'cache' items to only run on startup and then pub/sub thereafter.
+- [x] [WEB SERVER] Create API to receive published 'cache' items.
+- [x] [WEB SERVER] Change request for 'cache' items to only run on startup and then pub/sub thereafter.
 
 #### ~~Sunrise and Sunset~~
 - [x] [SERVER] Add sunrise and sunset times to weather info bundle.
