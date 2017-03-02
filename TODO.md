@@ -4,6 +4,7 @@
 #### Device: TiVo
 - [ ] [WEB SERVER] TiVo GUI to include now-next and/or tv listing UI for changing channel.
 - [x] [SERVER] Add new command for 'Input PIN' that will submit the PIN as a series of four numerical commands to the device.
+- [x] [WEB SERVER] New command for 'Input PIN' that will request server to submit the PIN to the device.
 
 #### Device LG TV
 - [ ] [SERVER] Setup/config to include input (HDMI, VGA, etc.) and input device name
