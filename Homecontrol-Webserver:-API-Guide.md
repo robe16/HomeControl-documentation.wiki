@@ -8,13 +8,9 @@ Returns a HTML page dependant on the variable {page}. Pages include home, tvguid
 
 Returns a HTML page created for the particular device as requested by the {room_id} and {device_id} variables.
 
-**GET** `/web/device/{room_id}/{device_id}`
+**GET** `/web/info/{service}`
 
-Returns a HTML page created for the particular device as requested by the {room_id} and {device_id} variables.
-
-**GET** `/web/account/{account_id}`
-
-Returns a HTML page created for the particular account as requested by the {account_id} variable.
+Returns a HTML page created for the particular information service as requested by the {service} variable.
 
 **GET** `/web/login`
 
@@ -49,10 +45,6 @@ Returns image as available in the the 'img' directory.
 
 Relay request for data to the main server for/from a particular device as requested by the {room_id} and {device_id} variables. {resource_requested} indicates the resource requested from the device. Further documentation to be produced for this.
 
-**GET** `/data/account/{account_id}/{resource_requested}`
-
-Relay request for data to the main server for/from a particular account as requested by the {account_id} variable. {resource_requested} indicates the resource requested from the device. Further documentation to be produced for this.
-
 
 ## Commands
 
@@ -61,9 +53,3 @@ Relay request for data to the main server for/from a particular account as reque
 _To be changed to **POST** in future iterations_
 
 Relay commands to the main server for relaying to the particular device as requested by the {room_id} and {device_id} variables. Query parameters identify the command to be sent (`command`) and others that are device or command specific. Further documentation to be produced for this.
-
-**POST/GET** `/command/account/{account_id}`
-
-_To be changed to **POST** in future iterations_
-
-Relay commands to the main server for relaying to the particular account as requested by the {account_id} variable. Query parameters identify the command to be sent (`command`) and others that are device or command specific. Further documentation to be produced for this.
