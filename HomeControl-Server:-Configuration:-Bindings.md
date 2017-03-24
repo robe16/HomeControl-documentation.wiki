@@ -1,7 +1,7 @@
 Example bundles configuration json:
 
     {
-        "bundles": {
+        "bindings": {
             "devices": {
                 "groups": {
                     "lounge": {
