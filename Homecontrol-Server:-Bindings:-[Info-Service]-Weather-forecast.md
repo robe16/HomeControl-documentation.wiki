@@ -1,6 +1,6 @@
 # Overview
 
-Weather forecast information is retrieved from the Met Office using the "structure_town" value from the [[Bundles Configuration|HomeControl Server: Configuration: Bundles]] file.
+Weather forecast information is retrieved from the Met Office using the "structure_town" value from the [[Bindings Configuration|HomeControl Server: Configuration: Bindings]] file.
 
 The weather bundle also uses the Met Office to retrieve the longitude and latitude of the location, which in turn is used to retrieve sunrise and sunset times from the Sunrise-Sunset service.
 
