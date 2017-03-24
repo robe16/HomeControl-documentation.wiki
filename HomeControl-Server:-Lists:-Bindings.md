@@ -1,4 +1,4 @@
-The bundles list json used to define bundle (device and info-service) properties, such as name, type, port, logo or api keys:
+The bundles list json used to define binding (device and info-service) properties, such as name, type, port, logo or api keys:
 
     {
         "tivo": {
