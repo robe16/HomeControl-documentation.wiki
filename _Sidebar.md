@@ -20,7 +20,7 @@
 * [[[Info Service] TV Listings|Homecontrol Server: Bindings: [Info Service] TV Listings]]
 * [[[Device] LG TV (Netcast OS)|Homecontrol Server: Bindings: [Device] LG TV (Netcast OS)]]
 * [[[Device] Virgin Media (TiVo)|Homecontrol Server: Bindings: [Device] Virgin Media (TiVo)]]
-* [[[Device] Nest|Homecontrol Server: Bundles: [Device] Nest]]
+* [[[Device] Nest|Homecontrol Server: Bindings: [Device] Nest]]
 
 
 ## [[HomeControl-webserver|HomeControl Webserver]]
