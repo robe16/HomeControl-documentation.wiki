@@ -8,18 +8,18 @@
 
 #### Server Configuration & Default Lists
 
-* [[[Configuration] Bundles|HomeControl Server: Configuration: Bundles]]
+* [[[Configuration] Bindings|HomeControl Server: Configuration: Bindings]]
 * [[[Configuration] Users|HomeControl Server: Configuration: Users]]
-* [[[List] Bundles|HomeControl Server: Lists: Bundles]]
+* [[[List] Bindings|HomeControl Server: Lists: Bindings]]
 * [[[List] TV Channels|HomeControl Server: Lists: TV Channels]]
 
 #### Bundles
 
-* [[[Info Service] Weather forecast|Homecontrol Server: Bundles: [Info Service] Weather forecast]]
-* [[[Info Service] News|Homecontrol Server: Bundles: [Info Service] News]]
-* [[[Info Service] TV Listings|Homecontrol Server: Bundles: [Info Service] TV Listings]]
-* [[[Device] LG TV (Netcast OS)|Homecontrol Server: Bundles: [Device] LG TV (Netcast OS)]]
-* [[[Device] Virgin Media (TiVo)|Homecontrol Server: Bundles: [Device] Virgin Media (TiVo)]]
+* [[[Info Service] Weather forecast|Homecontrol Server: Bindings: [Info Service] Weather forecast]]
+* [[[Info Service] News|Homecontrol Server: Bindings: [Info Service] News]]
+* [[[Info Service] TV Listings|Homecontrol Server: Bindings: [Info Service] TV Listings]]
+* [[[Device] LG TV (Netcast OS)|Homecontrol Server: Bindings: [Device] LG TV (Netcast OS)]]
+* [[[Device] Virgin Media (TiVo)|Homecontrol Server: Bindings: [Device] Virgin Media (TiVo)]]
 * [[[Device] Nest|Homecontrol Server: Bundles: [Device] Nest]]
 
 
@@ -29,12 +29,12 @@
 
 #### Bundles
 
-* [[[Info Service] Weather forecast|Homecontrol Webserver: Bundles: [Info Service] Weather forecast]]
-* [[[Info Service] News|Homecontrol Webserver: Bundles: [Info Service] News]]
-* [[[Info Service] TV Listings|Homecontrol Webserver: Bundles: [Info Service] TV Listings]]
-* [[[Device] LG TV (Netcast OS)|Homecontrol Webserver: Bundles: [Device] LG TV (Netcast OS)]]
-* [[[Device] Virgin Media (TiVo)|Homecontrol Webserver: Bundles: [Device] Virgin Media (TiVo)]]
-* [[[Device] Nest|Homecontrol Webserver: Bundles: [Device] Nest]]
+* [[[Info Service] Weather forecast|Homecontrol Webserver: Bindings: [Info Service] Weather forecast]]
+* [[[Info Service] News|Homecontrol Webserver: Bindings: [Info Service] News]]
+* [[[Info Service] TV Listings|Homecontrol Webserver: Bindings: [Info Service] TV Listings]]
+* [[[Device] LG TV (Netcast OS)|Homecontrol Webserver: Bindings: [Device] LG TV (Netcast OS)]]
+* [[[Device] Virgin Media (TiVo)|Homecontrol Webserver: Bindings: [Device] Virgin Media (TiVo)]]
+* [[[Device] Nest|Homecontrol Webserver: Bindings: [Device] Nest]]
 
 
 ## [[HomeControl-mirrorUI|HomeControl MirrorUI]]
