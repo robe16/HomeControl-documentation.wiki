@@ -2,6 +2,17 @@
 
 Being the core of the HomeControl project, the HomeControl-server acts as a service bus for the end to end design, connecting all other modules with the bundles as configured in the `config_bundles.json` file.
 
+# Components and Terminology
+In keeping with established, the HomeControl project is currently being developed to adopt the same base components and principles used within the OpenHAB project. The following is adopted from the [[OpenHAB website|http://docs.openhab.org/configuration/index.html]]:
+
+* Bindings - The numerous Add-ons to communicate with your devices
+* Things - Your devices represented in HomeControl
+* Items - properties and capabilities of your Things
+* Groups - collections or categories containing Items
+* Persistence - Services to store data over time
+
+Note: legacy code is being updated to reflect the new principle being adopted.
+
 # Interfaces
 
 ![server-interfaces](https://github.com/robe16/HomeControl-documentation/blob/master/images/interfaces/img_interfaces_server-devices.jpg)
