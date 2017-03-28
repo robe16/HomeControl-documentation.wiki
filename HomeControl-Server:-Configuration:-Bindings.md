@@ -4,7 +4,7 @@ Example bundles configuration json:
         "bindings": {
             "groups": [
                 {
-                    "sequence": 1,
+                    "sequence": 0,
                     "name": "Nest",
                     "things": [
                         {
@@ -17,58 +17,61 @@ Example bundles configuration json:
                                 "token": "c.f7lcKL6sDT7QWI2wrG1g7sjTQpF0mw3gCcyx0123456789xx9Y55fsRTo3kk0rjXabcdefghiJKLMNopqrstUvWxyZ2A31RDvDQpvWYErbwFWnI3LpgLRR79hw2OYHj4yvvKorWYmgr7m0NA",
                                 "state": "STATE",
                                 "redirect_url": "https://firebase-apiserver13-tah01-iad01.dapi.production.nest.com:9553/"
+                            }
                         }
                     ]
-                }
-
-                    "group_id": "lounge",
-                    "group_name": "Lounge",
-                    "devices": {
-                        "tv": {
-                            "device_type": "tv_lg_netcast",
-                            "device_name": "LG TV",
-                            "device_id": "tv",
+                },
+                    "sequence": 1,
+                    "name": "Lounge",
+                    "things": [
+                        {
+                            "sequence": 0,
+                            "type": "tv_lg_netcast",
+                            "name": "LG TV",
                             "details_public": {},
-                            "details": {
+                            "details_private": {
                                 "pairingkey": "012345",
                                 "ipaddress": "192.168.0.x"
                             }
                         },
-                        "virgin": {
-                            "device_type": "tivo",
-                            "device_id": "virgin",
-                            "device_name": "Virgin Media",
+                        {
+                            "sequence": 0,
+                            "type": "tivo",
+                            "name": "Virgin Media",
                             "details_public": {
                                 "package": ["XL", "movies_sky"]
                             },
-                            "details": {
+                            "details_private": {
                                 "mak": "0123456789",
                                 "pin": "1234",
                                 "ipaddress": "192.168.0.x"
                             }
                         }
-                    }
+                    ]
+                }
+            ],
+            "info_services": [
+                {
+                    "sequence": 0,
+                    "type": "news",
+                    "details_private": {},
+                    "details_public": {}
                 },
-                "nest": {
-                    "group_id": "nest",
-                    "group_name": "Nest",
-                    "devices": {
-                        "nest": 
-                        }
+                {
+                    "sequence": 1,
+                    "type": "tvlistings",
+                    "details_private": {},
+                    "details_public": {}
+                },
+                {
+                    "sequence": 2,
+                    "type": "weather",
+                    "details_private": {},
+                    "details_public": {
+                      "town": "Brighouse"
                     }
                 }
-            },
-            "info_services": {
-                "news": {
-                    "enabled": true
-                },
-                "tvlistings": {
-                    "enabled": true
-                },
-                "weather": {
-                    "enabled": true
-                }
-            }
+            ]
         },
         "structure": {
             "structure_name": "Home",
