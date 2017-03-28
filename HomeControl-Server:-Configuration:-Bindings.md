@@ -1,4 +1,4 @@
-Example bundles configuration json:
+Example bindings configuration json:
 
     {
         "bindings": {
