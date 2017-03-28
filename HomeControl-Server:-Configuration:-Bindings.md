@@ -2,8 +2,25 @@ Example bundles configuration json:
 
     {
         "bindings": {
-            "groups": {
-                "lounge": {
+            "groups": [
+                {
+                    "sequence": 1,
+                    "name": "Nest",
+                    "things": [
+                        {
+                            "sequence": 0,
+                            "type": "nest_account",
+                            "name": "Nest",
+                            "details_public": {},
+                            "details_private": {
+                                "tokenexpiry": "24/01/2027 22:21:19",
+                                "token": "c.f7lcKL6sDT7QWI2wrG1g7sjTQpF0mw3gCcyx0123456789xx9Y55fsRTo3kk0rjXabcdefghiJKLMNopqrstUvWxyZ2A31RDvDQpvWYErbwFWnI3LpgLRR79hw2OYHj4yvvKorWYmgr7m0NA",
+                                "state": "STATE",
+                                "redirect_url": "https://firebase-apiserver13-tah01-iad01.dapi.production.nest.com:9553/"
+                        }
+                    ]
+                }
+
                     "group_id": "lounge",
                     "group_name": "Lounge",
                     "devices": {
@@ -36,17 +53,7 @@ Example bundles configuration json:
                     "group_id": "nest",
                     "group_name": "Nest",
                     "devices": {
-                        "nest": {
-                            "device_type": "nest_account",
-                            "device_id": "nest",
-                            "device_name": "Nest",
-                            "details_public": {},
-                            "details": {
-                                "tokenexpiry": "24/01/2027 22:21:19",
-                                "token": "c.f7lcKL6sDT7QWI2wrG1g7sjTQpF0mw3gCcyx0123456789xx9Y55fsRTo3kk0rjXabcdefghiJKLMNopqrstUvWxyZ2A31RDvDQpvWYErbwFWnI3LpgLRR79hw2OYHj4yvvKorWYmgr7m0NA",
-                                "state": "STATE",
-                                "redirect_url": "https://firebase-apiserver13-tah01-iad01.dapi.production.nest.com:9553/"
-                            }
+                        "nest": 
                         }
                     }
                 }
