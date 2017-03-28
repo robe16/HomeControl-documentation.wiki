@@ -54,18 +54,21 @@ Example bindings configuration json:
                 {
                     "sequence": 0,
                     "type": "news",
+                    "type": "News",
                     "details_private": {},
                     "details_public": {}
                 },
                 {
                     "sequence": 1,
                     "type": "tvlistings",
+                    "type": "TV Listings",
                     "details_private": {},
                     "details_public": {}
                 },
                 {
                     "sequence": 2,
                     "type": "weather",
+                    "type": "Weather",
                     "details_private": {},
                     "details_public": {
                       "town": "Brighouse"
