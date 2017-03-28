@@ -35,7 +35,7 @@ Example bindings configuration json:
                             }
                         },
                         {
-                            "sequence": 0,
+                            "sequence": 1,
                             "type": "tivo",
                             "name": "Virgin Media",
                             "details_public": {
