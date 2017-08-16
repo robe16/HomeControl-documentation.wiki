@@ -2,6 +2,8 @@
 
 [[TODO/Outstanding Tasks|TODO]]
 
+[[Development and Deployment|Development-and-Deployment]]
+
 ## [[HomeControl-server|HomeControl Server]]
 
 #### [[API Guide|Homecontrol Server: API Guide]]
