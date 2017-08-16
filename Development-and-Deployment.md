@@ -4,6 +4,8 @@ The following demonstrations the approach being taken:
 ![Dev and Deploy Process](https://tech.winton.com/2017/04/continuous-deployment-of-containerised-microservic/target-process.png)
 Source: [https://tech.winton.com/2017/04/continuous-deployment-of-containerised-microservic/](https://tech.winton.com/2017/04/continuous-deployment-of-containerised-microservic/)
 
+**It should be noted that no tests have been written and relevant tests should be run as part of the deployment pipeline**
+
 ## Jenkins
 Each repository will contain a Jenkinsfile that is broken down into the following stages:
 * Prepare - set the variables to be used through the rest of the Jenkins process
