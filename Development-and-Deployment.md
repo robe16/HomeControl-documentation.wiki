@@ -15,6 +15,13 @@ Each repository will contain a Jenkinsfile that is broken down into the followin
 
 For simplicity, Jenkins has been configured to poll the GitHub repository as opposed to setting up a hook back to the Jenkins server.
 
+**HomeControl-webserver**
+
+The following String Parameters are configured as part of the pipeline to be passed into the Jenkinsfile:
+* `githubUrl` - GitHub URL for checking out project
+* `appName` - Name of application for Docker image and container
+* `deploymentServer` - Server to deploy the Docker container
+
 ## Docker
 Each repository will contain a Dockerfile that has the required Docker instructions to create an image for deployment to a Raspberry Pi running Raspbian Jessie.
 
