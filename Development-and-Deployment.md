@@ -8,7 +8,7 @@ Source: [https://tech.winton.com/2017/04/continuous-deployment-of-containerised-
 
 ## Jenkins
 Each repository will contain a Jenkinsfile that is broken down into the following stages:
-* Prepare - set the variables to be used through the rest of the Jenkins process
+* Parameters - set the variables passed through from the pipeline configuration
 * Checkout - retrieve the repository files from GitHub
 * Build - build Docker image and store in Docker registry
 * Deploy - run the newly created Docker image on the destination server
