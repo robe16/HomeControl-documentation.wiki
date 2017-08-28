@@ -16,6 +16,8 @@ Each repository will contain a Jenkinsfile that is broken down into the followin
 
 For simplicity, Jenkins has been configured to poll the GitHub repository as opposed to setting up a hook back to the Jenkins server.
 
+SSH passwordless login has been setup as per the following instructions: [https://www.tecmint.com/ssh-passwordless-login-using-ssh-keygen-in-5-easy-steps/](https://www.tecmint.com/ssh-passwordless-login-using-ssh-keygen-in-5-easy-steps/)
+
 ### Parameters
 The following section details the parameters configured as part of the pipeline to be passed into the Jenkinsfile for each of the project applications:
 
