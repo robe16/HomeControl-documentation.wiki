@@ -25,6 +25,7 @@ The following section details the parameters configured as part of the pipeline 
 * `githubUrl` - String Parameter: GitHub URL for checking out project
 * `appName` - String Parameter: Name of application for Docker image and container
 * `deploymentServer` - String Parameter: Server to deploy the Docker container
+* `deploymentUsername` - Username for the server the Docker container will be deployed to (used for ssh/scp)
 * `portApplication` - Port number for python application running within container
 * `portMapped` - Port number to map portApplication to
 * `portServer` - Port number that the core server application listens on
