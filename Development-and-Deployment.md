@@ -4,6 +4,8 @@ The following demonstrations the approach being taken:
 ![Dev and Deploy Process](https://tech.winton.com/2017/04/continuous-deployment-of-containerised-microservic/target-process.png)
 Source: [https://tech.winton.com/2017/04/continuous-deployment-of-containerised-microservic/](https://tech.winton.com/2017/04/continuous-deployment-of-containerised-microservic/)
 
+SSH passwordless login has been setup between the CICD server and the server(s) that the Docker images will be deployed on as per the following instructions: [https://www.tecmint.com/ssh-passwordless-login-using-ssh-keygen-in-5-easy-steps/](https://www.tecmint.com/ssh-passwordless-login-using-ssh-keygen-in-5-easy-steps/)
+
 **It should be noted that no tests have been written for any of the HomeControl applications and relevant tests should be run as part of the deployment pipeline**
 
 ## Jenkins
@@ -15,8 +17,6 @@ Each repository will contain a Jenkinsfile that is broken down into the followin
 * Start Container - start a Docker container from the image created as part of the pipeline build
 
 For simplicity, Jenkins has been configured to poll the GitHub repository as opposed to setting up a hook back to the Jenkins server.
-
-SSH passwordless login has been setup as per the following instructions: [https://www.tecmint.com/ssh-passwordless-login-using-ssh-keygen-in-5-easy-steps/](https://www.tecmint.com/ssh-passwordless-login-using-ssh-keygen-in-5-easy-steps/)
 
 ### Parameters
 The following section details the parameters configured as part of the pipeline to be passed into the Jenkinsfile for each of the project applications:
