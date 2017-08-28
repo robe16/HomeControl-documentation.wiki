@@ -12,6 +12,7 @@ Each repository will contain a Jenkinsfile that is broken down into the followin
 * Checkout - retrieve the repository files from GitHub
 * Build - build Docker image and store in Docker registry
 * Deploy - run the newly created Docker image on the destination server
+* Start Container - start a Docker container from the image created as part of the pipeline build
 
 For simplicity, Jenkins has been configured to poll the GitHub repository as opposed to setting up a hook back to the Jenkins server.
 
@@ -22,6 +23,9 @@ The following section details the parameters configured as part of the pipeline 
 * `githubUrl` - String Parameter: GitHub URL for checking out project
 * `appName` - String Parameter: Name of application for Docker image and container
 * `deploymentServer` - String Parameter: Server to deploy the Docker container
+* `portApplication` - Port number for python application running within container
+* `portMapped` - Port number to map portApplication to
+* `portServer` - Port number that the core server application listens on
 
 ## Docker
 Each repository will contain a Dockerfile that has the required Docker instructions to create an image for deployment to a Raspberry Pi running Raspbian Jessie.
