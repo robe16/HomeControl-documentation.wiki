@@ -4,7 +4,7 @@ The following demonstrations the approach being taken:
 ![Dev and Deploy Process](https://tech.winton.com/2017/04/continuous-deployment-of-containerised-microservic/target-process.png)
 Source: [https://tech.winton.com/2017/04/continuous-deployment-of-containerised-microservic/](https://tech.winton.com/2017/04/continuous-deployment-of-containerised-microservic/)
 
-SSH passwordless login has been setup between the CICD server and the server(s) that the Docker images will be deployed on as per the following instructions: [https://www.tecmint.com/ssh-passwordless-login-using-ssh-keygen-in-5-easy-steps/](https://www.tecmint.com/ssh-passwordless-login-using-ssh-keygen-in-5-easy-steps/)
+SSH passwordless login has been setup between the CICD server and the server(s) that the Docker images will be deployed on as per the instructions detailed [here](https://www.tecmint.com/ssh-passwordless-login-using-ssh-keygen-in-5-easy-steps/). It is to be noted that the [private key must be placed in the `/var/lib/jenkins/.ssh` directory](https://stackoverflow.com/a/38546769) with the [relevant permissions set](https://stackoverflow.com/a/40258272) in order for passwordless access to be granted.
 
 **It should be noted that no tests have been written for any of the HomeControl applications and relevant tests should be run as part of the deployment pipeline**
 
