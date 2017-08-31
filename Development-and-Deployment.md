@@ -21,6 +21,10 @@ For simplicity, Jenkins has been configured to poll the GitHub repository as opp
 ### Parameters
 The following section details the parameters configured as part of the pipeline to be passed into the Jenkinsfile for each of the project applications:
 
+**HomeControl-server**
+
+_TODO_
+
 **HomeControl-webserver**
 * `githubUrl` - String Parameter: GitHub URL for checking out project
 * `appName` - String Parameter: Name of application for Docker image and container
