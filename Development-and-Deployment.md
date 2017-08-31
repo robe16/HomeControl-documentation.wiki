@@ -1,6 +1,6 @@
 Work is underway to automate the continuous development and continuous development of the HomeControl environments.
 
-The following demonstrations the high level process implmented:
+The following demonstrations the high level process that has been implemented:
 ![Dev and Deploy Process](https://github.com/robe16/HomeControl-documentation/blob/master/images/cicd-lifecycle.jpg)
 
 
