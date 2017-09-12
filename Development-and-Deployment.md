@@ -22,8 +22,12 @@ For simplicity, Jenkins has been configured to poll the GitHub repository as opp
 The following section details the parameters configured as part of the pipeline to be passed into the Jenkinsfile for each of the project applications:
 
 **HomeControl-server**
-
-_TODO_
+* `githubUrl` - String Parameter: GitHub URL for checking out project
+* `appName` - String Parameter: Name of application for Docker image and container
+* `deploymentServer` - String Parameter: Server to deploy the Docker container
+* `deploymentUsername` - Username for the server the Docker container will be deployed to (used for ssh/scp)
+* `portApplication` - Port number for python application running within container
+* `portMapped` - Port number to map portApplication to
 
 **HomeControl-webserver**
 * `githubUrl` - String Parameter: GitHub URL for checking out project
@@ -32,7 +36,8 @@ _TODO_
 * `deploymentUsername` - Username for the server the Docker container will be deployed to (used for ssh/scp)
 * `portApplication` - Port number for python application running within container
 * `portMapped` - Port number to map portApplication to
-* `portServer` - Port number that the core server application listens on
+* `serverIp` - IP address for that the core server is running on
+* `serverPort` - Port number that the core server application listens on
 
 ## Docker
 Each repository will contain a Dockerfile that has the required Docker instructions to create an image for deployment to a Raspberry Pi running Raspbian Jessie.
