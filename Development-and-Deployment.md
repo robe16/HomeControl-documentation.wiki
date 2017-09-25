@@ -28,8 +28,8 @@ The following section details the parameters configured as part of the pipeline 
 * `deploymentUsername` - String Parameter: Username for the server the Docker container will be deployed to (used for ssh/scp)
 * `portApplication` - String Parameter: Port number for python application running within container
 * `portMapped` - String Parameter: Port number to map portApplication to
-* `fileConfigBindings` - Location of bindings config file on host device
-* `fileConfigUsers` - Location of user config file on host device
+* `fileConfigBindings` - String Parameter: Location of bindings config file on host device
+* `fileConfigUsers` - String Parameter: Location of user config file on host device
 
 **HomeControl-webserver**
 * `githubUrl` - String Parameter: GitHub URL for checking out project
