@@ -4,7 +4,7 @@
 
 Returns a HTML page dependant on the variable {page}. Pages include home, tvguide and about.
 
-**GET** `/web/device/{room_id}/{device_id}`
+**GET** `/web/device/{group_id}/{device_id}`
 
 Returns a HTML page created for the particular device as requested by the {room_id} and {device_id} variables.
 
@@ -41,14 +41,14 @@ Returns image as available in the the 'img' directory.
 
 ## Data requests
 
-**GET** `/data/device/{room_id}/{device_id}/{resource_requested}`
+**GET** `/data/device/{group_id}/{device_id}/{resource_requested}`
 
 Relay request for data to the main server for/from a particular device as requested by the {room_id} and {device_id} variables. {resource_requested} indicates the resource requested from the device. Further documentation to be produced for this.
 
 
 ## Commands
 
-**POST/GET** `/command/device/{room_id}/{device_id}`
+**POST/GET** `/command/device/{group_id}/{device_id}`
 
 _To be changed to **POST** in future iterations_
 
