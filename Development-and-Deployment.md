@@ -30,6 +30,7 @@ The following section details the parameters configured as part of the pipeline 
 * `portMapped` - String Parameter: Port number to map portApplication to
 * `fileConfigBindings` - String Parameter: Location of bindings config file on host device
 * `fileConfigUsers` - String Parameter: Location of user config file on host device
+* `fileLog` - String Parameter: Location of log file on host device
 
 **HomeControl-webserver**
 * `githubUrl` - String Parameter: GitHub URL for checking out project
