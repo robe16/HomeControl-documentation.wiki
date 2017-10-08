@@ -41,6 +41,7 @@ The following section details the parameters configured as part of the pipeline 
 * `portMapped` - String Parameter: Port number to map portApplication to
 * `serverIp` - String Parameter: IP address for that the core server is running on
 * `serverPort` - String Parameter: Port number that the core server application listens on
+* `fileLog` - String Parameter: Location of log file on host device
 
 ## Docker
 Each repository will contain a Dockerfile that has the required Docker instructions to create an image for deployment to a Raspberry Pi running Raspbian Jessie.
